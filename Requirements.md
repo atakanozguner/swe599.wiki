@@ -38,6 +38,17 @@ This document outlines the functional and non-functional requirements for the di
 - **RR7:** The system shall update the district inventory when a request is resolved.
 - **RR8:** The system shall change the status of resolved requests to "resolved."
 
+### Request Type Requirements
+- **RTR1:** The system shall allow users to create requests categorized by predefined types, including "clothes," "medical," "hygiene," "water," "food," and "shelter."
+- **RTR2:** The system shall allow users to select subtypes for each request type, such as specific clothing items (e.g., "Coat," "T-Shirt"), medical supplies (e.g., "Antibiotics," "Painkillers"), and hygiene products (e.g., "Soap," "Toothbrush").
+- **RTR3:** The system shall provide size options for clothing items, including standard sizes (e.g., "XS," "S," "M," "L," etc.) and shoe sizes.
+- **RTR4:** The system shall allow users to specify quantities for each request type to ensure accurate resource allocation.
+- **RTR5:** The system shall validate the subtype and size combinations during request creation to prevent invalid entries.
+- **RTR6:** The system shall use external data sources (e.g., a medicines JSON file) to populate the list of available medical subtypes dynamically.
+- **RTR7:** The system shall group hygiene items into logical categories, such as "Feminine Hygiene," "General Hygiene," and "Cleaning Supplies," and allow users to select specific items from these categories.
+- **RTR8:** The system shall display all request details, including type, subtype, size (if applicable), and quantity, in both the district details view and the request management interface.
+
+
 ## Inventory Management Requirements
 - **IMR1:** The system shall allow users (logged in) to view the current inventory of a district.
 - **IMR2:** The system shall allow admins to update inventory for a district.
