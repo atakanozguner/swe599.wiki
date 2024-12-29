@@ -1,5 +1,4 @@
-# Requirements Document
-
+# Software Requirements Specification
 ## Definitions
 
 - **District**: A geographical area managed within the system, containing inventory and handling requests. Hardcoded within static json file. Requests are assigned to the closest districts automatically.  
